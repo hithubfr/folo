@@ -85,7 +85,7 @@
     "react-dom": "19.0.0",
     "tailwindcss-content-visibility": "1.0.2",
     "tailwindcss-multi": "0.4.6",
-    "tar": "7.4.3",
+    "tar": "7.5.3",
     "unplugin-ast": "0.15.0",
     "utf-8-validate": "6.0.5",
     "vite-bundle-analyzer": "0.22.3",
