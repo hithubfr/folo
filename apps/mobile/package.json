@@ -86,7 +86,7 @@
     "expo-video": "2.2.2",
     "expo-web-browser": "14.2.0",
     "franc-min": "6.2.0",
-    "hono": "4.8.1",
+    "hono": "4.12.4",
     "i18next": "25.2.1",
     "immer": "10.1.1",
     "jotai": "2.12.5",
