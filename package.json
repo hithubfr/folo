@@ -55,7 +55,7 @@
     "rimraf": "6.0.1",
     "simple-git-hooks": "2.13.0",
     "svg-parser": "2.0.4",
-    "tar": "7.4.3",
+    "tar": "7.5.10",
     "tsx": "4.20.3",
     "turbo": "2.5.4",
     "typescript": "catalog:",
