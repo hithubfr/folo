@@ -76,7 +76,7 @@
     "electron-vite": "3.1.0",
     "es-toolkit": "1.39.3",
     "fake-indexeddb": "6.0.1",
-    "happy-dom": "18.0.1",
+    "happy-dom": "20.8.8",
     "hono": "4.8.1",
     "html-minifier-terser": "7.2.0",
     "js-yaml": "4.1.0",
