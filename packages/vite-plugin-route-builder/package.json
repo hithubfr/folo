@@ -19,7 +19,7 @@
     "@types/node": "24.0.3",
     "es-toolkit": "1.39.3",
     "fast-glob": "3.3.3",
-    "happy-dom": "18.0.1",
+    "happy-dom": "20.8.9",
     "react-router": "7.6.2",
     "tsdown": "0.12.8",
     "typescript": "catalog:",
