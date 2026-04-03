@@ -53,7 +53,7 @@
     "@follow/types": "workspace:*",
     "@types/js-yaml": "4.0.9",
     "@types/node": "24.0.3",
-    "electron": "35.1.5",
+    "electron": "39.8.5",
     "electron-devtools-installer": "4.0.0",
     "hono": "4.8.1",
     "typescript": "catalog:"
